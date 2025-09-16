@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Stoned in Retreat
+## Notes: Displays Stone of Retreat spells on the world map (Valanior)
+## Author: OpenTTD
+## Version: 1.0.0
+
+## SavedVariables: StonedInRetreatDB
+libs\Astrolabe\Load.xml
+core.lua
+stoneData.lua
+options.lua
