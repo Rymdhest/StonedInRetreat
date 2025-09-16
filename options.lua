@@ -7,7 +7,7 @@ title:SetText("Stoned in Retreat")
 
 
 local checkbox1 = CreateFrame("CheckButton", "StonedInRetreatHideUndiscovered", panel, "InterfaceOptionsCheckButtonTemplate")
-checkbox1:SetPoint("TOPLEFT", subText, "BOTTOMLEFT", 0, -12)
+checkbox1:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -12)
 checkbox1.text = _G[checkbox1:GetName().."Text"]
 checkbox1.text:SetText("Hide uncompleted teleports")
 
